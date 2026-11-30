@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../../style/style..css">
+        <link rel="shortcut icon" href="../../img/favicon.png">
+        <title>Tela de login</title>
+    </head>
+    <body>
+        <div class="principal">
+            <h1>Login</h1>
+            <hr class="top">
+            <form autocomplete="on" onsubmit="mostrarEmail(event)">
+                <div>
+                    <label for="iemail">Email</label>
+                    <input type="email" name="email" id="iemail" placeholder="Digite seu email" minlength="5" required autocomplete="email">
+                </div>
+                <div>
+                    <label for="isenha">Senha</label>
+                    <input type="password" name="senha" id="isenha" placeholder="Digite sua senha" minlength="5" required autocomplete="new-password"> 
+                </div>
+                <button type="submit">Enviar</button>
+            </form>
+            <div class="fundo">
+                <a href="../register/index.html">Ainda não tenho uma conta</a>
+                <hr>
+            </div>
+            <p id="mensagem"></p>
+        </div>
+        
+        <script> 
+            function mostrarEmail(event){
+                const email = document.getElementById("iemail").value;
+                const senha = document.getElementById("isenha").value;
+
+                event.preventDefault();
+                if (email === "aslarthursantana@gmail.com" && senha === "6464@Arthur!" || email === "vinicius.lima@f1rst.com.br" && senha === "alura82C38F!"){
+                setTimeout(()=>{
+                    document.getElementById("mensagem").textContent = "redirecionando em 3..."
+                }, 1000);
+                setTimeout(()=>{
+                    document.getElementById("mensagem").textContent = "redirecionando em 2..."
+                }, 2000);
+                setTimeout(()=>{
+                    document.getElementById("mensagem").textContent = "redirecionando em 1..."
+                }, 3000);
+                setTimeout(()=>{
+                    window.location.href = "../cafeteria/site/index.html";
+                }, 4000)
+                }
+                else if (email !== "aslarthursantana@gmail.com" && email !== "vinicius.lima@f1rst.com.br"){
+                    alert("Email incorreto");
+                }
+                else{
+                    alert("Senha incorreta")
+                }
+
+            }
+        </script>
+    </body>
+</html> 
