@@ -1,3 +1,132 @@
 @charset "utf-8";
 
 /*Todas as demais mídias*/
+
+/* Typical Device Breakpoints
+
+Pequenas telas: até 599px
+Celulares: de 600px a 767px
+Tablets: de 768px a 991px
+PCs: de 992px a 1200px
+Grandes telas: acima de 1200px
+
+*/
+
+@media print { /* impresão */
+    body{
+        background-image: url("../imagens/back-print.jpg"); /* desnecessário */;
+    }
+    main{
+        border: 2px solid black;
+        width: 90%
+    }
+
+    main > h1{
+        font-family: 'Courier New', Courier, monospace;
+        text-shadow: none;
+        color: black;
+    }
+    img#a{
+        display: none;
+    }
+
+    img#b{
+        display: none;
+    }
+
+    img#c{
+        display: none;
+    }
+
+    img#d{
+        display: none;
+    }
+
+    img#e{
+        display: block;
+    }
+
+    main::after{
+        content: "Essa impressão foi feita através do criador Arthur Santana";
+        text-decoration: overline;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 991px) { /* Tablet */
+    body{
+        background-image: url("../imagens/back-tablet.jpg");
+    }
+    img#a{
+    display: none;
+    }
+
+    img#b{
+        display: block;
+    }
+
+    img#c{
+        display: none;
+    }
+
+    img#d{
+        display: none;
+    }
+
+    img#e{
+        display: none;
+    }
+}
+
+@media screen and (min-width: 992px) and (max-width: 1200px){ /* Desktop */
+    body{
+        background-image: url("../imagens/back-pc.jpg");
+    }
+    img#a{
+        display: none;
+    }
+
+    img#b{
+        display: none;
+    }
+
+    img#c{
+        display: none;
+    }
+
+    img#d{
+        display: block;
+    }
+
+    img#e{
+        display: none;
+    }
+}
+@media screen and (min-width: 1200px) { /* Grandes telas */
+    body{
+        background-image: url("../imagens/back-tv.jpg");
+    }
+
+    main{
+        width: 900px;
+    }
+
+    img#a{
+        display: none;
+    }
+
+    img#b{
+        display: none;
+    }
+
+    img#c{
+        display: none;
+    }
+
+    img#d{
+        display: none;
+    }
+
+    img#e{
+        display: block;
+    }
+}
