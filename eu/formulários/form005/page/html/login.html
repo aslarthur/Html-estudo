@@ -13,6 +13,10 @@
             <h2 class="cardtitle">Login</h2>
             <form autocomplete="on" onsubmit="acao(event)">
                 <p>
+                    <label for="nome">Nome</label>
+                    <input type="text" name="nome" id="nome" placeholder="Digite seu primeiro nome" required minlength="5" autocomplete="name">
+                </p>
+                <p>
                     <label for="email">Email</label>
                     <input type="email" name="email" id="email" placeholder="exemplo@gmail.com" required minlength="5" autocomplete="email">
                 </p>

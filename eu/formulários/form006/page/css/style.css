@@ -1,0 +1,180 @@
+@charset "utf-8";
+
+
+:root{
+    --cor1: #302933;
+    --cor2: #2C1F33;
+    --cor3: #2B1536;
+    --cor4: #4D1569;
+    --cor5: #67009C;
+}
+div.card p#mensagem{
+    text-align: center;
+    color: white;
+}
+body{
+    background-color: var(--cor4);
+}
+
+div.card{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--cor2);
+    padding: 20px;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.486);
+}
+
+div.card > h2.cardtitle{
+    color: white;
+    text-align: center;
+    box-shadow: 2px 2px 7px rgba(0, 0, 0, 0.089);
+}
+
+div.card > form label{
+    background-image: linear-gradient(to right, var(--cor4) 5%, white );
+    color: transparent;
+    background-clip: text;
+    display: block;
+    margin: 5px 0px 5px 0px;
+    text-align: center; 
+    font-weight: 500;
+}
+
+div.card > form input{
+    display: block;
+    margin: 5px auto 5px auto;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    padding: 5px;
+}
+
+div.card > form input:focus{
+    border: 1px solid var(--cor3);
+}
+
+div.card > form input:user-invalid{
+    border: 1px solid red;
+}
+
+div.card > form input:user-valid{
+    border: 1px solid var(--cor3)
+}
+
+div.card > form button{
+    display: block;
+    border: none;
+    margin: 60px auto 60px auto;
+    background-color: var(--cor4);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 1px 2px 7px rgba(0, 0, 0, 0.171);
+    font-weight: 500;
+}
+
+div.card > form button:hover{
+    background-color: var(--cor3);
+}
+
+
+
+@media screen and (min-width: 1050px){
+    div.card{
+        padding: 10px;
+        margin: 10px;
+        width: 100%;
+        max-width: 460px;
+        height: 390px;
+        border: 1px solid black;
+        
+    }
+    div.card > h2.cardtitle{
+        font-size: 2em;
+        background-color: var(--cor3);
+        margin: -11px -11px 11px -11px;
+        padding: 10px;
+        border: 1px solid black;
+        border-radius: 5px 5px 0px 0px;
+    }
+
+    div.card > form label{
+        font-size: 1.5em;
+    }
+
+    div.card > form input{
+        width: 100%;
+        max-width: 400px;
+        padding: 8px;
+        
+    }
+    div.card > form input::placeholder{
+        font-size: 1em;
+    }
+
+    div.card > form button{
+        background-color: var(--cor1);
+    }
+    div.card > form p#mensagem{
+        margin: -25px;
+    }
+}
+@media screen and (min-width: 750px) and (max-width: 1050px){
+    div.card{
+        border: 1px solid black;
+        width: 100%;
+        max-width: 360px;
+    }
+    div.card > h2.cardtitle{
+        font-size: 1.9em;
+        background-color: var(--cor3);
+        margin: -20px -20px 20px -20px;
+        padding: 10px;
+        border-radius: 5px 5px 0px 0px;
+    }
+    
+    div.card > form label{
+        font-size: 1.5em;
+    }
+
+    div.card > form input{
+        width: 100%;
+        max-width: 200px;
+    }
+    div.card > form input::placeholder{
+        font-size: 1em;
+    }
+    div.card > form button{
+        margin: 10px auto;
+    }
+}
+@media screen and (max-width: 750px){
+    div.card{
+        border: 1px solid black;
+        width: 100%;
+        max-width: 300px;
+    }
+    div.card > h2.cardtitle{
+        font-size: 1.5em;
+        background-color: var(--cor3);
+        margin: -20px -20px 20px -20px;
+        padding: 10px;
+        border-radius: 5px 5px 0px 0px;
+    }
+    
+    div.card > form label{
+        font-size: 1.2em;
+    }
+
+    div.card > form input{
+        width: 100%;
+        max-width: 200px;
+    }
+    div.card > form input::placeholder{
+        font-size: 1em;
+    }
+    div.card > form button{
+        margin: 5px auto;
+    }
+}

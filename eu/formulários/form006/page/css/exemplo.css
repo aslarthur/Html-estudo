@@ -1,0 +1,164 @@
+@charset "utf-8";
+
+:root{
+    --cor1: #302933;
+    --cor2: #2C1F33;
+    --cor3: #2B1536;
+    --cor4: #4D1569;
+    --cor5: #67009C;
+    --cor6: #b69e5c49;
+}
+
+*{
+    font-family:Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/*HEADER*/
+header{
+    background-color: var(--cor5);
+    padding: 20px;
+}
+header > h1{
+    margin: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    text-align: center;
+    text-shadow: 1px 1px 7px rgba(0, 0, 0, 0.315);
+}
+
+header > nav{
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    gap: 100px;
+}
+
+header > nav > a{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+}    
+header > nav > a{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+}    
+
+header > nav > a:hover{
+    text-decoration: underline;
+    
+}    
+  
+/*body/main*/
+body{
+    margin: 0px;
+    background-color: var(--cor6);
+}
+
+main > div.card1{
+    background-color: white;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 20px auto 20px auto;
+    text-align: center;
+    width: 100%;
+    max-width: 800px;
+}
+
+main > div.card1 > h2{
+    color: var(--cor4);
+}
+
+main > div> div.imagem > img{
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px;
+    margin: 10px;
+    outline: 2px dashed black;
+    outline-offset: 5px;
+}
+
+main > div > div.imagem > p{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -420%);
+}
+
+main > div.card2{
+    background-color: white;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 20px auto 20px auto;
+    
+    width: 100%;
+    max-width: 800px;
+}
+
+main > div.card2 > h2{
+    color: var(--cor4);
+    text-align: center;
+}
+
+main > div.card2 > p{
+    color: #382719;
+    text-align: left;
+}
+
+main > div.card3{
+    background-color: white;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 20px auto 20px auto;
+    
+    width: 100%;
+    max-width: 800px;
+}
+
+main > div.card3 > h2{
+    color: var(--cor4);
+    text-align: center;
+}
+
+main > div.card3 > p{
+    color: #382719;
+    text-align: left;
+}
+
+
+/* configurando listas não ordenadas*/
+li{
+    margin: 10px;
+}
+/*footer*/
+
+footer{
+    background-color: var(--cor4);
+    padding: 20px;
+}
+footer > p{
+    margin: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+
+@media screen and (max-width: 1050px){
+    header nav,a{
+        display: block;
+        margin: 20px;
+    }
+    main > div.card1, 
+    main > div.card2, 
+    main > div.card3{
+        width: 100%;
+        max-width: 400px;
+    }
+    main > div.card1 > div.imagem > img{
+        width: 100%;
+        max-width: 200px;
+        outline-offset: 5px;
+    }
+}
