@@ -1,0 +1,33 @@
+@charset "utf-8";
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-image: url("../img/Orion_2.jpg") ;
+}
+
+h1{
+    text-align: center;
+    margin: 50px 20px 10px 20px;
+    color: white;
+}
+
+p.descrition{
+    color: white;
+    text-align: center;
+}
+
+h2{
+    color: #29213B;
+}
+
+div{
+    background-color: white;
+    text-align: center;
+    width: 30vw;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
