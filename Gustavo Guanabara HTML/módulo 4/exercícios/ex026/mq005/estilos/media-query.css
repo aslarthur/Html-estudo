@@ -1,1 +1,27 @@
 @charset "utf-8";
+
+/* Typical Device Breakpoints
+
+Pequenas telas: até 599px
+Celulares: de 600px a 767px
+Tablets: de 768px a 991px
+PCs: de 992px a 1200px
+Grandes telas: acima de 1200px
+
+*/
+
+@media screen and (min-width: 768px) {
+    i#burguer{
+        display: none;
+    }
+    menu{
+        display: block;
+    }
+    menu > ul > li{
+        display: inline-block;
+        margin: auto;
+    }
+    main{
+        width: 768px;
+    }
+}
