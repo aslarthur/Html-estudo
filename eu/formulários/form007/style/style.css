@@ -33,6 +33,8 @@ main{
 
     transition: .5s;
     transition-timing-function: ease;
+
+    box-shadow: 3px 3px 10px #281236a6;
 }
 
 div.imagem{
@@ -81,7 +83,7 @@ div.formulario > form input::placeholder{
 }
 
 div.formulario > form input:focus{
-    outline: none;
+    outline: #5F2C82;
 }
 
 div.formulario > form input:user-invalid{
@@ -90,6 +92,10 @@ div.formulario > form input:user-invalid{
 
 div.formulario > form input:user-valid{
     outline: 1px solid green;
+}
+
+div.formulario > form input:focus{
+    outline: 1px solid 
 }
 
 div.formulario > form > button{
@@ -103,10 +109,13 @@ div.formulario > form > button{
     font-weight: bolder;
     font-size: 16px;
     cursor: pointer;
+    transition: .5s;
+    transition-timing-function: ease;
 }
 
 div.formulario > form > button:hover{
     background-color: #4A9B9C;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.100);
 }
 
 div.formulario > form > a{
@@ -123,10 +132,14 @@ div.formulario > form > a{
     color: black;
     font-weight: 500;
     padding: 10px;
+    transition: .5s;
+    transition-timing-function: ease;
 }
 
 div.formulario > form > a:hover{
     background-color: #4A9B9C;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.100);
+
 }
 
 @media screen and (min-width: 768px) and (max-width: 992px) {
@@ -137,6 +150,7 @@ div.formulario > form > a:hover{
     main{
         width: 60%;
         height: 420px;
+        box-shadow: 3px 3px 10px #85244871;
     }
 
     div.imagem{
@@ -171,9 +185,13 @@ div.formulario > form > a:hover{
         background-color: #D63972;
     }
 
-    div.formulario > form input{
+    div.formulario > form  input{
         height: 90%;
         background-color: #0570C1;
+    }
+
+    div.formulario > form  input:focus{
+        outline: 1px solid #701c3b;
     }
 
     div.formulario > form button{
@@ -202,6 +220,7 @@ div.formulario > form > a:hover{
     main{
         width: 700px;
         height: 400px;
+        box-shadow: 3px 3px 10px #4f3970a9;
     }
 
     div.imagem{
@@ -238,6 +257,10 @@ div.formulario > form > a:hover{
         color: white;
     }
 
+    div.formulario > form input:focus{
+        outline: 1px solid #2E2D9B;
+    }
+
     div.formulario > form > button{
         margin: 20px auto;
         height: 45px;
@@ -250,6 +273,10 @@ div.formulario > form > a:hover{
 
     div.formulario > form > a{
         height: 45px;
-        border: 1px solid #2E2D9B;
+        border: 1px solid #3f3dce;
+    }
+
+    div.formulario > form > a:hover{
+        background-color: #3e3bc7;
     }
 }
