@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../style/style.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+        <title>Login</title>
+    </head>
+    <body>
+        <main>
+            <div class="imagem">
+                <!--Aqui vai a imagem-->
+            </div>
+            <div class="formulario">
+                <h1>Login</h1>
+                <p>Faça o login para acessar a sua área de trabalho.</p>
+                <form autocomplete="on" onsubmit="enviar(event)">
+                    <div class="email">
+                        <i class="material-symbols-outlined">email</i>
+                        <input type="email" name="email" id="email" placeholder="Digite seu email" required autocomplete="email">
+                    </div>
+                    <div class="senha">
+                        <i class="material-symbols-outlined">password</i>
+                        <input type="password" name="senha" id="senha" placeholder="Digite sua senha" required autocomplete="current-password">
+                    </div>
+                    <button type="submit">Entrar</button>
+                    <a href="#" class="botao">
+                        Esqueci a senha
+                        <i class="material-symbols-outlined">email</i>
+                    </a>
+                </form>
+            </div>
+        </main>
+        <script src="../script/script.js"></script>
+    </body>
+</html>

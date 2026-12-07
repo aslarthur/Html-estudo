@@ -1,9 +1,7 @@
-function enviarDados(event) {
+function enviar(event) {
     event.preventDefault();
-    let p = document.getElementById("mensagem");
-    setTimeout(()=>{
-        p.innerText = "dados enviados!";
-    }, 1000);
+    let m = document.getElementsByTagName("h1")[0];
+    m.innerText = "Dados enviados!"
     setTimeout(()=>{
         location.reload();
     }, 3000)
