@@ -30,6 +30,9 @@ main{
     border-radius: 20px;
 
     overflow: hidden;
+
+    transition: .5s;
+    transition-timing-function: ease;
 }
 
 div.imagem{
