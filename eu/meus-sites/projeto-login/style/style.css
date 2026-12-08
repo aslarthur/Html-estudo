@@ -1,0 +1,246 @@
+@charset "utf-8";
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: #ec7368;
+}
+
+main{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    background-color: white;
+    width: 200px;
+    height: 530px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.199);
+
+    overflow: hidden;
+
+    transition: .5s;
+    transition-timing-function: ease;
+
+}
+
+main > div.imagem{
+    background: url("../img/mobile.avif");
+    background-size: cover;
+    background-position: center center;
+
+    width: 100%;
+    height: 200px;
+}
+
+main > div.formulario{
+    padding: 10px;
+}
+
+main > div.formulario > h1{
+    text-align: center;
+    margin-bottom: 5px;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.164);
+}
+
+main > div.formulario > p{
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+main > div.formulario > form > div.email, div.senha{
+    display: flex;
+    gap: 5px;
+    margin: 5px auto;
+    background-color: #1D4964;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+main > div.formulario > form > div.email, div.senha{
+    color: white;
+}
+
+main > div.formulario > form input{
+    width: 90%;
+    border-radius: 5px;
+    border: none;
+    background-color: #009dff;
+    padding: 3px;
+}
+
+main > div.formulario > form input::placeholder{
+    color: black;
+}
+
+main > div.formulario > form input:focus{
+    border: none;
+    outline: 1px solid #be576d;
+}
+
+main > div.formulario > form input:user-invalid{
+    outline: 1px solid red;
+}
+
+main > div.formulario > form input:user-valid{
+    outline: 1px solid green;
+}
+
+main > div.formulario > form > button{
+    display: block;
+    margin: 20px auto 5px auto;
+    width: 98%;
+    border: none;
+    background-color: #F4728E;
+    padding: 5px;
+    border-radius: 5px;
+    transition: .3s;
+    transition-timing-function: ease;
+    font-weight: bolder;
+    font-size: 1em;
+}
+
+main > div.formulario > form > button:hover{
+    background-color: #be576d;
+}
+
+main > div.formulario > form > a{
+    display: flex;
+    margin: 10px auto 0px auto;
+    justify-content: center;
+    text-decoration: none;
+    color: black;
+    gap: 8px;
+    width: 98%;
+    border: none;
+    background-color: #F4728E;
+    padding: 5px;
+    border-radius: 5px;
+    transition: .3s;
+    transition-timing-function: ease;
+    font-weight: bolder;
+}
+
+main > div.formulario > form > a:hover{
+    background-color: #be576d;
+}
+
+main > div.formulario > form > a > i{
+    font-size: 1.5em;
+}
+
+main > div.formulario > form p#mensagem{
+    text-align: center;
+    margin: 8px;
+}
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+    body{
+        background-image: linear-gradient(to bottom, #453073, #9E7FAB);
+    }
+
+    main{
+        width: 500px;
+        height: 370px;
+        box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.164);
+    }
+
+    main > div.imagem{
+        float: right;
+        height: 100%;
+        width: 40%;
+        background: url("../img/tablet.jpg") no-repeat;
+        background-position: center center;
+        background-size: cover;
+    }
+
+    main > div.formulario{
+        float: left;
+        height: 100%;
+        width: 60%;
+    }
+
+    main > div.formulario > p{
+        margin-bottom: 10px;
+    }
+
+    main > div.formulario > form > div.senha,  main > div.formulario > form > div.email{
+        display: flex;
+        align-items: center;
+        margin: 20px auto;
+        height: 40px;
+        background-color: #493574;
+    }
+
+    main > div.formulario > form input{
+        background-color: #9956c5;
+        height: 100%;
+    }
+
+    main > div.formulario > form input:focus{
+        outline: 1px solid #AF8AB3;
+    }
+
+    main > div.formulario > form > button, main > div.formulario > form > a{
+        background-color: #C68CC6;
+    }
+
+    main > div.formulario > form > button:hover, main > div.formulario > form > a:hover{
+        background-color: #4B357D;
+    }
+}
+
+@media screen and (min-width: 993px) {
+    body{
+        background-image: linear-gradient(to bottom, #BF67BB, #A6C6F7);
+    }
+    main{
+        width: 700px;
+        height: 420px;
+    }
+
+    main > div.imagem{
+        float: left;
+        width: 50%;
+        height: 100%;
+        background: url("../img/pc.avif") no-repeat;
+        background-position: center center;
+        background-size: cover;
+    }
+
+    main > div.formulario{
+        float: right;
+        width: 50%;
+        height: 100%;
+    }
+
+    main > div.formulario > form > div.senha, main > div.formulario > form > div.email{
+        display: flex;
+        align-items: center;
+        height: 45px;
+        margin: 25px auto;
+        background-color: #9051A6;
+    }
+    
+    main > div.formulario > form input{
+        height: 100%;
+        background-color: #3a6ef3;
+    }
+
+    main > div.formulario > form > button,  main > div.formulario > form > a{
+        margin: 20px auto;
+        height: 40px;
+        background-color: #83ACE4;
+    }
+    main > div.formulario > form > button:hover,  main > div.formulario > form > a:hover{
+        background-color: #3a6ef3;
+    }
+}
