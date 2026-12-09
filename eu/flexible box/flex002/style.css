@@ -1,0 +1,88 @@
+@charset "utf-8";
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+    background-color: #10288c;
+}
+
+div.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #1a2a68;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+}
+
+div.child{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #1b2343;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+}
+
+div.child1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #869dfa;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+}
+
+div.child2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #aebeff;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+div.child3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    width: 100px;
+    height: 100px;
+    background-color: #d2dbff;
+    border-radius: 50%;
+}
+
+div.child4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 50px;
+    height: 50px;
+    background-color: #a7baff;
+    border-radius: 50%;
+}
+
+div.child5{
+    width: 5px;
+    height: 5px;
+    background-color: white;
+    border-radius: 50%;
+}
