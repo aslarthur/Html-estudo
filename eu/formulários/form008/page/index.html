@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../style/style.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+        <title>Login</title>
+    </head>
+    <body>
+        <main>
+            <h1>Login</h1>
+            <p>Bem vindo(a)! Faça o login para ter acesso a sua área de trabalho.</p>
+            <form autocomplete="on" onsubmit="atualizarPagina()">
+                <div class="email">
+                    <label for="email"><i class="material-symbols-outlined">email</i></label>
+                    <input type="email" name="email" id="email" placeholder="Digite seu email" autocomplete="email" required>
+                </div>
+                <div class="senha">
+                    <label for="senha"><i class="material-symbols-outlined">lock</i></label>
+                    <input type="password" name="senha" id="senha" placeholder="Digite sua senha" autocomplete="new-password" required>
+                    <button type="button" onclick="mostrarSenha()"><i class="material-symbols-outlined" id="icon">visibility_off</i></button>
+                </div>
+                <button type="submit">Enviar</button>
+            </form>
+        </main>
+        <script>
+            function mostrarSenha() {
+                // Para mostrar a senha
+                const input = document.getElementById("senha");
+                if (input.type == "text") {
+                    input.type = "password";
+                }else{
+                    input.type = "text";
+                }
+
+                // Para mudar o icone
+
+                let icon = document.getElementById("icon");
+
+                if (icon.textContent == "visibility_off"){
+                    icon.textContent = "visibility"
+                }else{
+                    icon.textContent = "visibility_off";
+                }
+                
+            }
+            function atualizarPagina() {
+                event.preventDefault()
+                setTimeout(()=>{
+                    window.location.href = "action.html";
+               }, 3000);
+            }
+            
+        </script>
+    </body>
+</html

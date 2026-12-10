@@ -1,0 +1,104 @@
+@charset "utf-8";
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("../img/background.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+main{
+    width: 400px;
+    height: 390px;
+    border-radius: 20px;
+    border: 2px solid rgb(255, 255, 255, .3);
+    background-color: rgb(75, 75, 75, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 5px;
+}
+
+main > h1, main > p{
+    color: white;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+main > form > div.senha, main > form >div.email{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    background-color: rgb(255, 255, 255, 0.2);
+    margin: 30px auto;
+    width: 90%;
+    height: 40px;
+    border-radius: 11px;
+    padding: 5px;
+    
+}
+
+main > form div.email > label > i, main > form div.senha > label > i {
+    color: rgb(255, 255, 255, 0.6) ;
+}
+
+
+main > form input{
+    width: 90%;
+    color: #d3ffda;
+}
+main > form input, main > form input:focus{
+    outline: none;
+    border: none;
+    background-color: transparent;
+}
+
+main > form input::placeholder{
+    color: rgb(255, 255, 255, 0.6);
+}
+
+main > form input:user-invalid{
+    text-decoration: 2px dashed red;
+}
+
+main > form button[type = "button"] {
+    margin-left: auto;
+    margin-right: 20px;
+    display: flex;
+    color: rgb(255, 255, 255, 0.6) ;
+    
+    border: none;
+    background-color: transparent;
+}
+
+
+main > form button[type = "submit"] {
+    display: block;
+    text-align: center;
+    background-color: rgb(255, 255, 255, 0.2);
+    color: rgb(255, 255, 255, 0.6);
+    border: none;
+    padding: 10px;
+    width: 150px;
+    height: 50px;
+    border-radius: 15px;
+    margin: 50px auto;
+    cursor: pointer;
+}
+
+main > form button[type = "submit"]:hover{
+    background-color: rgb(255, 255, 255, 0.1);
+}
+
+main > form button[type = "submit"]:active{
+    background-color: black;
+}
