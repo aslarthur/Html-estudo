@@ -1,0 +1,67 @@
+@charset "utf-8";
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background-color: rgb(34, 34, 34);
+    background-image: 
+    radial-gradient(circle 300px at left top, rgb(0, 0, 201), rgb(255, 0, 255), transparent),
+        radial-gradient(circle 300px at left bottom, rgb(0, 0, 201), rgb(255, 0, 255), transparent),
+            radial-gradient(circle 300px at right top, rgb(0, 0, 201), rgb(255, 0, 255), transparent),
+                radial-gradient(circle 300px at right bottom, rgb(0, 0, 201), rgb(255, 0, 255), transparent),
+                    radial-gradient(circle 300px at center center, rgb(0, 0, 201), rgb(255, 0, 255), transparent),
+                        url("img/unicornio.jpg");
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+main{
+    background-image:
+        
+        linear-gradient(to right, blue, rgb(255, 0, 255));
+    padding: 5px;
+    border-radius: 20px;
+    width: 430px;
+    height: 150px;
+    color: white;
+}
+
+main > h1{
+    text-align: center;
+    color: transparent;
+    background-image: radial-gradient(circle 50px, rgb(255, 0, 255) 60%, blue);
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.151);
+    background-clip: text;
+}
+
+div.statistics{
+    display: flex;
+    align-items: center;
+    border: 1px solid white;
+    border-radius: 10px;
+    margin: 20px 10px 10px 10px;
+    overflow: hidden;
+
+}
+
+div.card{
+    color: transparent;
+    background-clip: text;
+    background-image: radial-gradient(circle 50px, brown, yellow);
+    text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.151);
+    text-align: center;
+    padding: 5px;
+    flex: 1;
+    padding: 10px;
+    border-left: 1px solid white;
+}
