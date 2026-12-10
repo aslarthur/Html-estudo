@@ -38,10 +38,8 @@ main{
 
 main > h1{
     text-align: center;
-    color: transparent;
-    background-image: radial-gradient(circle 50px, rgb(255, 0, 255) 60%, blue);
+    color: white;
     text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.151);
-    background-clip: text;
 }
 
 div.statistics{
