@@ -1,0 +1,236 @@
+@charset "utf-8";
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #F7FBFD;
+}
+
+main{
+    padding: 40px;
+    transition: 2s linear;
+}
+
+p{
+    text-align: justify;
+}
+
+div.apresentacao{
+    transition: 2s linear;
+}
+
+div.apresentacao > h3{
+    margin-top: 140px;
+    margin-bottom: 20px;
+    color: #3A8E9B;
+    font-weight: 100;
+    font-family: monospace;
+    font-size: 1.4em;
+}
+
+div.apresentacao > h1{
+    color: #091F3B;
+    font-size: 2.5em;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+div.apresentacao > p{
+    color: #3c4f81;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px 10px 40px 0px;
+}
+
+div.apresentacao > a{
+    display: inline-block;
+    margin-bottom: 80px;
+    background-color: #091F3B;
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    transition: .5s linear;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+div.apresentacao > a:hover{
+    background-color: #0d2e5c;
+}
+
+div.apresentacao > a:active{
+    background-color: #184d97;
+
+}
+
+main > div.abertura > div.img{
+    transition: 2s linear;
+}
+
+main div.abertura > div.img > img{
+    margin: 0px -40px 80px -40px;
+    width: calc(100% + 80px);
+    height: 250px;
+}
+
+div.jornada{
+    display: block;
+    margin: auto;
+    height: 10vw;
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 230px;
+}
+
+div.dados > div.jornada > h2{
+    margin-bottom: 20px;
+    font-size: 1.9em;
+    font-weight: 600;
+    color: #091F3B;
+}
+
+div.dados > div.jornada > p{
+    color: #3c4f81;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 40px;
+    margin: 0px 10px 50px 0px;
+    font-size: .9em;
+}
+
+div.cards{
+    display: block;
+    height: 300px;
+    width: 60%;
+    margin: 0px auto;   
+}
+
+div.card{
+    margin: 40px auto;
+    flex: 1;
+    display: block;
+}
+
+div.cards > div.card> hr{
+    width: 100%;
+    border: none;
+    background-color: #62C0BA;
+    height: 2px;
+}
+
+div.card > h2{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+div.card > p{
+    color: #3c4f81;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+footer{
+    margin-top: 380px;
+    background-color: #091F3B;
+    padding: 20px;
+    height: 150px;
+    color: white;
+}
+
+footer > span{
+    cursor: pointer;
+    color: #29A1BA;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: .5s linear;
+}
+
+footer > span:hover{
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+
+}
+
+footer > h2, footer > p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+@media screen and (min-width: 776px) {
+    main > div.abertura{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    main > div.abertura > div.apresentacao, main > div.abertura > div.img{
+        flex: 0.5;
+    }
+
+    main > div.abertura > div.apresentacao > h3{
+        font-size: 1.6em;
+        font-weight: 100;
+    }
+
+    main > div.abertura > div.apresentacao > h1{
+        font-size: 4.5em;
+    }
+
+    main > div.abertura > div.img{
+        display: flex;
+        justify-content: flex-end;
+        height: 100vh;
+    }
+
+    main > div.abertura > div.img > img{
+        width: 100%;
+        max-width: 1100px;
+        height: 100%;
+        max-height: 1300px;
+        margin: -40px;
+    }
+
+    main > div.dados > div.jornada{
+        margin-bottom: 25px;
+    }
+
+    main > div.dados > div.cards{
+        display: flex;
+        width: 70%;
+        gap: 15px;
+        margin: 0px auto;
+    }
+
+    main > div.dados > div.cards > div.card{
+        flex: 1;
+    }
+    
+    footer{
+        margin-top: -110px;
+        padding: 10px;
+        height: 200px;
+    }
+
+    footer > h2{
+        font-size: 1.8em;
+        margin-top: 20px;
+        margin-bottom: 15px;
+    }
+
+    footer > p{
+        font-size: 1.2em;
+        margin-top: 20px;
+        margin-bottom: 15px;
+    }
+
+    footer > span{
+        display: block;
+        margin-top: 20px;
+        font-size: 1.1em;
+    }
+
+}

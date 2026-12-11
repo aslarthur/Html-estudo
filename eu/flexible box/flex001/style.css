@@ -33,6 +33,7 @@ menu > a{
     margin: 0px;
     background-color: rgb(197, 97, 26);
     padding: 12px;
+    transition: .5s linear;
 }
 
 menu > div.linha{
