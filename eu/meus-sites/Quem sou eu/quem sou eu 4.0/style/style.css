@@ -15,6 +15,15 @@
     box-sizing: border-box;
     scroll-behavior:smooth;
     transition: .5s ease-in-out;
+    cursor: url("../img/cursor.png") 10 10, auto;
+}
+
+a:hover,
+header > h2:hover,
+div.cards > div.card:hover,
+div.cards > div.card:hover *,
+div.circle > img:hover{
+    cursor: url("../img/cursor-hover.png") 10 10, auto;
 }
 
 body{
@@ -35,6 +44,11 @@ header{
 header > h2{
     color: var(--header-title);
     margin-left: 20px;
+}
+
+header > h2:hover{
+    color: #72f3e4;
+    transform: translateY(-3px);
 }
 
 header > menu{
@@ -82,11 +96,20 @@ main > div.apresentation > div.home > div.data > p{
     color: var(--texts-p);
 }
 
+main > div.apresentation > div.home > div.data > a > img {
+    object-fit: cover;
+    width: 30px;
+    height: 30px;
+    border-right: 1px solid white;
+    padding-right: 5px;
+}
+
 main > div.apresentation > div.home > div.data > a{
     text-align: center;
     display: flex;
     align-items: center;
     justify-content: center;
+    gap: 8px;
     background-color: var(--header-title);
     width: 150px;
     height: 50px;
@@ -288,5 +311,17 @@ footer > p > a{
 
     main > div.apresentation > div.image > img{
         object-fit: none;
+    }
+}
+
+@keyframes base{
+    0%{
+        transform: scale(1);
+        background-image: radial-gradient(circle 100px at right bottom, var(--header-title), transparent)
+    }
+
+    100%{
+        transform: scale(1.1);
+        background-image: radial-gradient(circle 100px at right bottom, var(--header-title), transparent);
     }
 }
