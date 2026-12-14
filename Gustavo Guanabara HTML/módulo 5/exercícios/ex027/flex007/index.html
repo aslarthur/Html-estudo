@@ -7,9 +7,9 @@
         <style>
             div.container{
                 background-color: lightsalmon ;
-
+                height: 300px;
                 display: flex;
-
+                align-items: flex-start;
                 flex-flow: row wrap;
 
             }
@@ -21,27 +21,18 @@
 
             }
 
-            div#i1{
-                order: 0;
-            }
-
             div#i2{
-                order: -2;
+                align-self: auto;
             }
             div#i3{
-                order: 4;
-            }
-            div#i4{
-                order: 8;
+                align-self: flex-end;
             }
             div#i5{
-                order: 2;
+                align-self: center;
             }
-            div#i6{
-                order: 0;
-            }
+
             div#i7{
-                order: -4;
+                align-self: stretch;
             }
         </style>
     </head>
