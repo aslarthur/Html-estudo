@@ -1,0 +1,433 @@
+@charset "utf-8";
+
+/* google fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=BBH+Bogle&family=Bebas+Neue&family=Caveat:wght@400..700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Londrina+Solid:wght@100;300;400;900&family=Momo+Trust+Display&family=Oswald:wght@200..700&family=Passion+One:wght@400;700;900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sriracha&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    /* Colors */
+ 
+    --gold: #E2D4A8;
+    --dark-gold: #C8A66A;
+    --dark-purple: #2D2438; 
+    --light-purple: #241B31;
+
+    /* fonts */
+
+    --sans-serif: Arial, Helvetica, sans-serif;
+    --serif: Georgia, 'Times New Roman', Times, serif;
+    --standard: "Roboto", Arial, Helvetica, sans-serif;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    scroll-behavior: smooth;
+}
+
+div.home{
+    position: relative;
+    background-image: 
+        
+        radial-gradient(circle 150px at left top, var(--gold), var(--dark-gold), transparent),
+        radial-gradient(circle 150px at right bottom, var(--gold), var(--dark-gold), transparent),
+        linear-gradient(to bottom, rgb(36, 27, 49, .8), rgb(36, 27, 49, .8)),
+        url("../img/background-home.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+div.home > div.items{
+    text-align: center;
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+div.home > div.items > h3{
+    font-family: var(--standard);
+    color: var(--dark-gold);
+    font-size: .9em;
+    margin-bottom: 10px;
+    font-weight: 900;
+}
+
+div.home > div.items > h1{    
+    font-size: 5em;
+    margin-bottom: 5px;
+    font-family: var(--serif);
+    color: white;
+}
+
+div.home > div.items > h4{
+    font-size: 1em;
+    color: white;
+}
+
+div.home > div.items > hr{
+    border: none;
+    border-top: 2px solid var(--dark-gold);
+    width: 130px;
+    margin: 10px auto 40px auto;
+}
+
+div.home > div.items > p{
+    display: block;
+    color: rgb(255, 255, 255, .9);
+    font-family: var(--standard);
+    font-size: 1.1em;
+}
+
+div.home > div.items > a{
+    display: block;
+    width: 200px;
+    margin: auto;
+    margin-top: 30px;
+    padding: 10px;
+    border-radius: 30px;
+    border: 2px solid var(--dark-gold);
+    text-decoration: none;
+    font-weight: bolder;
+    cursor: pointer;
+    transition: .3s ease;
+    color: white;
+}
+
+div.home > div.items > a:hover{
+    transform: translateY(-5px);
+    background-color: var(--dark-gold);
+}
+
+div.home > h6{
+    position: absolute;
+    top: 95%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+div.main > header{
+    background-color: rgb(45, 36, 56, .8);
+    backdrop-filter: blur(10px);
+    gap: 10px;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+}
+
+div.main > header > menu{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    row-gap: 10px;
+    padding: 10px;
+    justify-content: space-evenly;
+}
+
+div.main > header > menu > a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: .9em;
+    transition: .3s linear;
+}
+
+div.main > header > menu > a:hover{
+    color: #906F7C;
+}
+
+div.main > h3{
+    text-align: center;
+    margin: 30px 0px 10px 0px;
+    color: #CAAA6E;
+    font-family: var(--standard);
+    font-weight: 600;
+}
+
+div.main > h2{
+    font-family: var(--serif);
+    font-size: 2.1em;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+div.main > p{
+    margin-bottom: 30px;
+    color: rgb(36, 27, 49, .8);
+    text-align: center;
+    font-size: 1em;
+}
+
+div.main > div.cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    row-gap: 30px;
+    margin-bottom: 80px;
+}
+
+div.main > div.cards > div.card{
+    padding: 10px;
+    width: 250px;
+    height: 200px;
+    border: 1px solid var(--gold);
+    transition: .3s linear;
+}
+
+div.main > div.cards > div.card:hover{
+    transform: translateY(-5px);
+    box-shadow: -7px 8px 19px -12px rgba(0, 0, 0, 0.329);
+}
+
+div.main > div.cards > div.card > h4{
+    color: var(--gold);
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.3em;
+}
+
+div.main > div.cards > div.card > h3{
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 1.8em;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+div.main > div.cards > div.card > p{
+    text-align: center;
+    color: rgba(0, 0, 0, 0.7);
+    font-size: 1.1em;
+}
+
+div.main > div.cards > div.card > h5{
+    font-weight: 800;
+    margin: 10px;
+    text-align: center;
+}
+
+div.main > div.dress-code{
+    padding: 20px;
+    background-color: #513c66;
+    flex-wrap: wrap;
+    border-bottom: 2px solid #624463;
+}
+
+div.main > div.dress-code > div.img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+div.main > div.dress-code > div.img > img{
+    height: 300px;
+    width: 300px;
+}
+
+div.main > div.dress-code > div.data{
+    text-align: left;
+    margin-top: 10px;
+}
+
+div.main > div.dress-code > div.data > h5{
+    color: var(--dark-gold);
+    font-family: var(--standard);
+    font-size: 1.1em;
+}
+
+div.main > div.dress-code > div.data > h2{
+    color: white;
+    margin: 10px 0px;
+    font-family: var(--serif);
+    font-size: 2.1em;
+}
+
+div.main > div.dress-code > div.data > p{
+    text-align: justify;
+    color: rgb(255, 255, 255, .7);
+    margin: 10px 0px;
+}
+
+div.main > div.dress-code > div.data > h3{
+    color: red;
+    margin-bottom: 30px;
+}
+
+div.main > div.dress-code > div.data > div.colors {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+div.main > div.dress-code > div.data > div.colors > div.color1{
+    background-color: red;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: 1px solid white;
+    transition: .2s linear;
+}
+
+div.main > div.dress-code > div.data > div.colors > div.color2{
+    background-color: green;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: 1px solid white;
+    transition: .2s linear;
+}
+
+div.main > div.dress-code > div.data > div.colors > div.color3{
+    background-color: blue;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: 1px solid white;
+    transition: .2s linear;
+}
+
+div.main > div.dress-code > div.data > div.colors > div.color1:hover, div.main > div.dress-code > div.data > div.colors > div.color2:hover, div.main > div.dress-code > div.data > div.colors > div.color3:hover{
+    transform: translateY(-5px);
+    box-shadow: -7px 8px 19px -12px rgba(0, 0, 0, 0.596);
+}
+
+div.main > div.location{
+    padding: 30px;
+    text-align: center;
+    background-color: #342641;
+}
+
+div.main > div.location > h3{
+    color: var(--gold);
+    font-family: var(--standard);
+    font-size: 1.2em;
+    margin: 10px 0px;
+}
+
+div.main > div.location > h2{
+    color: white;
+    font-size: 1.8em;
+    font-family: var(--serif);
+    margin: 10px 0px 20px 0px;
+}
+
+div.main > div.location > p{
+    color: rgb(255, 255, 255, .7)
+}
+
+div.main > div.location > a{
+    display: block;
+    width: 230px;
+    padding: 10px;
+    margin: 20px auto;
+    border-radius: 40px;
+    font-family: var(--standard);
+    transition: .2s linear;
+}
+
+div.main > div.location > a.form{
+    background-color: #C8A66A;
+    border: 1px solid transparent;
+    color: black;
+    text-decoration: none;
+}
+
+div.main > div.location > a.form:hover{
+    color: white;
+    background-color: transparent;
+    border: 1px solid #C8a66a;
+    transform: translateY(-5px);
+}
+
+div.main > div.location > a.location{
+    border: 1px solid #c8a66a;
+    color: white;
+    text-decoration: none;
+}
+
+div.main > div.location > a.location:hover{
+    background-color: #c8a66a;
+    color: black;
+    transform: translateY(-5px);
+}
+
+footer{
+    background-color: #241B31;
+    text-align: center;
+}
+
+footer > p, footer > p > a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    transition: .2s linear;
+}
+
+footer > p > a:hover{
+    color: #72549c;
+}
+
+@media screen and (min-width: 992px) {
+    div.home > h6{
+        font-size: 1.1em;
+    }
+
+    div.home > div.items > h3{
+        font-size: 1.2em;
+    }
+
+    div.home > div.items > h1{
+        font-size: 7.5em;
+    }
+
+    div.home > div.items > h4{
+        font-size: 1.3em;
+    }
+
+    div.home > div.items > hr{
+        width: 200px;
+        margin-bottom: 10px;
+    }
+
+    div.home > div.items > p{
+        font-size: 1.3em;
+    }
+
+    div.main > header{
+        padding: 15px;
+    }
+
+    div.main > div.dress-code > div.data{
+        text-align: center;
+    }
+
+    div.main > div.dress-code > div.data > p{
+        text-align: center;
+        margin: 10px auto;
+        width: 500px;
+    }
+
+    div.main > div.dress-code > div.colors{
+        width: 300px;
+    }
+
+    div.home{
+    background-image: 
+        radial-gradient(circle 20vw at left top, var(--gold), var(--dark-gold), transparent),
+        radial-gradient(circle 20vw at right bottom, var(--gold), var(--dark-gold), transparent),
+        linear-gradient(to bottom, rgb(36, 27, 49, .8), rgb(36, 27, 49, .8)),
+        url("../img/background-home.jpg");
+    }
+
+    footer{
+        padding: 10px;
+    }
+}
