@@ -1,38 +1,33 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Flexible box</title>
-        <style>
-            div.container{
-                background-color: lightsalmon ;
-                height: 300px;
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexible Box</title>
+    <style>
+        div.conteiner {
+            background-color: lightsalmon;
 
-                display: flex;
-                flex-flow: row nowrap;
-                justify-content: space-around;
+            display: flex;
+        }
 
-                align-items: end;
-
-            }
-
-            div.items{
-                background-color: lightblue;
-                border: 1px solid black;
-                text-align: center;
-            }
-        </style>
-    </head>
-    <body>
-        <div class="container">
-            <div class="items">A</div>
-            <div class="items">B</div>
-            <div class="items">C</div>
-            <div class="items">D</div>
-            <div class="items">E</div>
-            <div class="items">F</div>
-            <div class="items">G</div>
-        </div>
-    </body>
+        div.item {
+            background-color: lightskyblue;
+            border: 1px solid black;
+            text-align: center;
+            flex: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="conteiner">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+        <div class="item">D</div>
+        <div class="item">E</div>
+        <div class="item">F</div>
+        <div class="item">G</div>
+    </div>
+</body>
 </html>
