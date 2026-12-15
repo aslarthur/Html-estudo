@@ -177,3 +177,204 @@
       .hero .eyebrow { font-size: .6rem; }
       .gallery-grid { grid-template-rows: 220px 150px; }
     }
+
+    /* TABLETS E NOTEBOOKS MENORES */
+@media (max-width: 1024px) {
+
+    .details-grid {
+        gap: 12px;
+    }
+
+    .detail-card {
+        padding: 30px 18px;
+    }
+
+    .dress-copy {
+        padding: 55px 40px;
+    }
+
+    .gallery-grid {
+        grid-template-rows: 220px 220px;
+    }
+
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+
+    .details-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: 260px repeat(2, 190px);
+    }
+
+    .gallery-grid figure:first-child {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+}
+
+/* CELULARES */
+@media (max-width: 760px) {
+
+    .wrap {
+        width: calc(100% - 34px);
+    }
+
+    .hero {
+        min-height: 92svh;
+        background-position: 55% center;
+    }
+
+    .hero h1 {
+        font-size: clamp(5rem, 25vw, 8rem);
+    }
+
+    .hero-content {
+        padding: 80px 0 70px;
+    }
+
+    /* NAVEGAÇÃO */
+    .nav-inner {
+        min-height: 60px;
+        justify-content: flex-start;
+        overflow-x: auto;
+        gap: 25px;
+        padding-inline: 17px;
+        scrollbar-width: none;
+    }
+
+    .nav-inner::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav a {
+        flex: 0 0 auto;
+        font-size: .62rem;
+    }
+
+    /* SEÇÕES */
+    .welcome,
+    .gallery {
+        padding: 82px 0;
+    }
+
+    .details {
+        padding: 82px 0;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-top: 36px;
+    }
+
+    .detail-card {
+        min-height: auto;
+        padding: 30px 20px;
+    }
+
+    /* TRAJE */
+    .dress-code {
+        grid-template-columns: 1fr;
+    }
+
+    .dress-photo {
+        min-height: 390px;
+    }
+
+    .dress-copy {
+        padding: 60px 30px 70px;
+    }
+
+    /* GALERIA */
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: 260px repeat(2, 180px);
+        gap: 9px;
+        margin-top: 35px;
+    }
+
+    .gallery-grid figure:first-child {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    /* CONFIRMAÇÃO */
+    .rsvp {
+        padding: 82px 22px;
+    }
+
+}
+
+/* CELULARES PEQUENOS */
+@media (max-width: 480px) {
+
+    .wrap {
+        width: calc(100% - 28px);
+    }
+
+    .hero {
+        min-height: 88svh;
+    }
+
+    .hero h1 {
+        font-size: clamp(4.5rem, 24vw, 6.5rem);
+    }
+
+    .hero .eyebrow {
+        font-size: .6rem;
+        letter-spacing: .16em;
+    }
+
+    .hero p:not(.eyebrow) {
+        font-size: .85rem;
+    }
+
+    .section-title {
+        font-size: clamp(2.5rem, 11vw, 3.5rem);
+    }
+
+    .welcome-copy {
+        font-size: 1.1rem;
+    }
+
+    .dress-photo {
+        min-height: 320px;
+    }
+
+    .dress-copy {
+        padding: 50px 24px 60px;
+    }
+
+    .gallery-grid {
+        grid-template-rows: 220px repeat(2, 150px);
+    }
+
+    .button {
+        padding: 11px 20px;
+        font-size: .7rem;
+    }
+
+}
+
+/* CELULARES MUITO ESTREITOS */
+@media (max-width: 360px) {
+
+    .hero h1 {
+        font-size: 4.3rem;
+    }
+
+    .nav-inner {
+        gap: 18px;
+    }
+
+    .gallery-grid {
+        grid-template-rows: 190px repeat(2, 135px);
+    }
+
+}
