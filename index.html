@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arthur | Desenvolvedor</title>
+
+    <style>
+        @charset "UTF-8";
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #080808;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 30px 20px;
+        }
+
+        main {
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+        }
+
+        header img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 2.2em;
+            letter-spacing: -1px;
+        }
+
+        header p {
+            font-size: .8em;
+            letter-spacing: 6px;
+            margin-top: 8px;
+        }
+
+        header span {
+            display: block;
+            color: #999;
+            font-size: .9em;
+            margin-top: 20px;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 13px;
+            margin-top: 35px;
+        }
+
+        .links a {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            padding: 19px 20px;
+
+            background: #111;
+            border: 1px solid #292929;
+            border-radius: 9px;
+
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+
+            transition: .2s;
+        }
+
+        .links a:hover {
+            background: #1c1c1c;
+            border-color: #666;
+            transform: translateY(-2px);
+        }
+
+        .links a:first-child {
+            background: white;
+            color: black;
+            border-color: white;
+        }
+
+        .links a:first-child:hover {
+            background: #ddd;
+        }
+
+        footer {
+            margin-top: 40px;
+            color: #666;
+            font-size: .8em;
+        }
+
+        @media (max-width: 480px) {
+            header img {
+                width: 130px;
+                height: 130px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <main>
+        <header>
+            <img src="logo.png" alt="Logo Arthur">
+
+            <h1>Arthur</h1>
+            <p>DESENVOLVEDOR</p>
+
+            <span>Transformando ideias em experiências na web.</span>
+        </header>
+
+        <section class="links">
+            <a href="https://SEU-PORTFOLIO.com" target="_blank">
+                Meu portfólio <span>↗</span>
+            </a>
+
+            <a href="https://wa.me/55SEUNUMERO" target="_blank">
+                Solicitar orçamento <span>↗</span>
+            </a>
+
+            <a href="https://instagram.com/SEU_USUARIO" target="_blank">
+                Instagram <span>↗</span>
+            </a>
+
+            <a href="https://github.com/SEU_USUARIO" target="_blank">
+                GitHub <span>↗</span>
+            </a>
+        </section>
+
+        <footer>
+            © 2026 Arthur
+        </footer>
+    </main>
+
+</body>
+</html>
