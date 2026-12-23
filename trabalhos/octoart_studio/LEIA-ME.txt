@@ -1,0 +1,23 @@
+OCTOART STUDIO — VERSÃO ATUALIZADA
+
+DASHBOARD
+- Abra dashboard/index.html.
+- O formulário FAÇA SEU PEDIDO registra solicitações no localStorage do navegador.
+- Clique em ABRIR PAINEL para acessar o painel.
+- O painel tem somente duas áreas principais: Visão geral e Pedidos.
+- Em Pedidos, filtre, aceite (Em produção), conclua ou recuse solicitações.
+
+WHATSAPP
+- Abra whatsapp/index.html. Os botões de contato levam ao WhatsApp informado no projeto.
+
+AVALIAÇÕES
+- As duas versões têm cards de avaliações e formulário para deixar uma avaliação.
+- Avaliações novas são salvas localmente no navegador.
+
+IMPRESSORA 3D
+- Ilustração vetorial animada; passe o cursor sobre ela para movimentar o cabeçote e destacar a peça.
+
+IMPORTANTE
+- Esta é uma demonstração local. localStorage não sincroniza entre computadores ou celulares.
+- Para receber pedidos reais de clientes em outros aparelhos, será necessário conectar Supabase ou outro backend.
+- Fotos e textos de produtos continuam sendo placeholders e devem ser substituídos pelos dados reais do estúdio.
