@@ -1,1 +1,13 @@
 @charset "utf-8";
+
+header, header > menu{
+    flex-flow: column nowrap;
+}
+
+header > h1{
+    flex: 0;
+}
+
+header > menu > a{
+    width: 90vw;
+}
